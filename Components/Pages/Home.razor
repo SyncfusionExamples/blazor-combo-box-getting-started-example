@@ -1,12 +1,12 @@
 ﻿@page "/"
 
-    <div class="control_wrapper">
-        <SfComboBox DataSource="@Games" TValue="string" TItem="GamesData"
-                        Placeholder="Select a game" PopupHeight="400px" PopupWidth="250px">
-            <ComboBoxFieldSettings Value="ID" Text="Name">
-            </ComboBoxFieldSettings>
-        </SfComboBox>
-    </div>
+<div class="control_wrapper">
+    <SfComboBox DataSource="@Games" TValue="string" TItem="GamesData"
+                    Placeholder="Select a game" PopupHeight="400px" PopupWidth="250px">
+        <ComboBoxFieldSettings Value="ID" Text="Name">
+        </ComboBoxFieldSettings>
+    </SfComboBox>
+</div>
 
 @code {
     public class GamesData
